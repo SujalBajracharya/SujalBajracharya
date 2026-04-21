@@ -1,15 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0a,50:1a1a2e,100:16213e&height=220&section=header&text=Sujal%20Bajracharya&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20%E2%80%A2%20React%20%26%20Next.js%20%E2%80%A2%20CS%20Student%20%F0%9F%87%B3%F0%9F%87%B5&descSize=17&descColor=64B5F6&animation=fadeIn" width="100%" />
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=2800&pause=900&color=64B5F6&center=true&vCenter=true&width=620&lines=Building+beautiful+UIs+with+React+%E2%9A%9B%EF%B8%8F;Obsessed+with+clean+code+%26+great+UX+%F0%9F%8E%A8;CS+Student+from+Kathmandu%2C+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Always+shipping%2C+always+learning+%F0%9F%9A%80)](https://git.io/typing-svg)
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujalbajracharya)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://sujalbajracharya.dev)
-[![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujal@example.com)
-[![GitHub followers](https://img.shields.io/github/followers/SujalBajracharya?style=for-the-badge&logo=github&logoColor=white&color=181717)](https://github.com/SujalBajracharya)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://sujalbajracharya.com.np)
+[![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujal.bajracharya55@gmail.com)
+
 
 </div>
 
@@ -19,14 +16,16 @@
 
 ## 👋 Hey, I'm Sujal
 
-I'm a **frontend-focused CS student** from Lalitpur, Nepal, passionate about crafting fast, accessible, and beautifully designed web experiences. I live in the React ecosystem, love working with Next.js, and obsess over the little details — smooth animations, thoughtful layouts, and interfaces that just *feel right*.
+I'm a **frontend-focused Computer Science student** from Nepal, passionate about building responsive and interactive web applications. I primarily work with **React** and enjoy turning ideas into real, usable products.
 
-Currently looking for **internships, freelance projects, and open-source collabs** where I can contribute and grow.
+I focus on **clean UI, functional features, and real-world projects** rather than just tutorials.
 
-- 🎓 Studying **Computer Science** at [Your University]
-- 🔭 Currently building — **[your current project]**
+Currently looking for **internships and real-world opportunities** to grow as a developer.
+
+
+- 🎓 Studying **Computer Science** at Asia e University
 - 🌱 Exploring — **TypeScript, Framer Motion, tRPC**
-- 💡 Fun fact — I design in Figma before I write a single line of JSX
+- 💡 Fun fact — I learn best by building full projects
 
 ---
 
@@ -49,9 +48,9 @@ Currently looking for **internships, freelance projects, and open-source collabs
 
 **Backend & Data (working knowledge)**
 
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-%23005C99.svg?style=for-the-badge&logo=swagger&logoColor=white)
 
 **Workflow**
@@ -67,49 +66,53 @@ Currently looking for **internships, freelance projects, and open-source collabs
 
 ## 🚀 Projects
 
-> These are things I actually built and am proud of. Each one taught me something new.
+> Real projects I built while learning — focused on functionality, UI, and problem-solving.
 
 <br/>
 
-### 🔷 [Project Name One](https://github.com/SujalBajracharya/project-one)
-**[One-line hook — what problem does this solve or what makes it cool]**
+### 🔷 HomeMovie  
+https://github.com/SujalBajracharya/HomeMovie  
 
-Built with `Next.js` · `Tailwind CSS` · `Firebase`
+**A movie browsing app with search and dynamic UI**
 
-- 🔑 Key feature — e.g., Real-time data sync with Firebase, sub-200ms load times
-- 🎨 Key feature — e.g., Fully responsive, designed from scratch in Figma
-- 📈 Impact/result — e.g., Used by 200+ students at my university
+Built with `React` · `API Integration` · `CSS` · `Tailwind`
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)](https://your-demo-link.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/project-one)
+-  Fetches and displays movie data dynamically from API  
+-  Search functionality for quick movie lookup  
+-  Clean and responsive UI layout  
 
----
-
-### 🔷 [Project Name Two](https://github.com/SujalBajracharya/project-two)
-**[One-line hook — what problem does this solve or what makes it cool]**
-
-Built with `React` · `TypeScript` · `REST API`
-
-- 🔑 Key feature — e.g., Custom hooks for complex state logic
-- 🎨 Key feature — e.g., Smooth page transitions with Framer Motion
-- 📈 Impact/result — e.g., Featured in [hackathon / class / community]
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)](https://your-demo-link.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/project-two)
+[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/HomeMovie)
 
 ---
 
-### 🔷 [Project Name Three](https://github.com/SujalBajracharya/project-three)
-**[One-line hook — what problem does this solve or what makes it cool]**
+### 🔷 SocialConnect  
+https://github.com/SujalBajracharya/SocialConnect  
 
-Built with `Next.js` · `Node.js` · `MongoDB`
+**Basic social platform with user interaction features**
 
-- 🔑 Key feature
-- 🎨 Key feature
-- 📈 Impact/result
+Built with `Firebase` · `React ` · `MUI` · `Tailwind`
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-%23000000.svg?style=flat-square&logo=vercel&logoColor=white)](https://your-demo-link.vercel.app)
-[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/project-three)
+-  User authentication (login/signup)  
+-  Backend data handling with database integration  
+-  MVC architecture using Spring Boot  
+
+[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/SocialConnect)
+
+---
+
+### 🔷 PokeDex  
+https://github.com/SujalBajracharya/PokeDex  
+
+**Interactive Pokémon explorer with multiple features**
+
+Built with `React` · `API` · `State Management`
+
+-  Search and explore Pokémon data  
+-  Compare feature for different Pokémon  
+-  Multi-page UI with routing and state handling  
+
+[![GitHub](https://img.shields.io/badge/Source%20Code-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/SujalBajracharya/PokeDex)
+
 
 <br/>
 
@@ -121,7 +124,7 @@ Built with `Next.js` · `Node.js` · `MongoDB`
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -134,7 +137,7 @@ Built with `Next.js` · `Node.js` · `MongoDB`
 
 ---
 
-## 📅 Contribution Graph
+## Contribution Graph
 
 <div align="center">
 
@@ -161,9 +164,9 @@ Built with `Next.js` · `Node.js` · `MongoDB`
 
 I love connecting with other developers, designers, and anyone building something interesting.
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sujalbajracharya)
-[![Email](https://img.shields.io/badge/Drop%20me%20an%20email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujal@example.com)
-[![Portfolio](https://img.shields.io/badge/View%20my%20Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://sujalbajracharya.dev)
+
+[![Email](https://img.shields.io/badge/Drop%20me%20an%20email-%23EA4335.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sujal.bajracharya55@gmail.com)
+[![Portfolio](https://img.shields.io/badge/View%20my%20Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://www.sujalbajracharya.com.np/)
 
 <br/>
 
